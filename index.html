@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IA na Prática | Culminância da Eletiva </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero">
+
+        <div class="etiqueta">
+            ELETIVA
+        </div>
+
+        <h1>🤖 IA na Prática</h1>
+
+        <h2>Culminância da Eletiva
+            PEI Abilio Fontes Prof.</h2>
+
+        <p>
+            Durante esta eletiva os estudantes exploraram conceitos de
+            Inteligência Artificial, criação de conteúdo digital,
+            geração de imagens, engenharia de prompts e aplicações
+            da IA na educação e no cotidiano.
+        </p>
+<div class="seta-quiz">
+    ⬇️ Experimente também nosso desafio "IA ou Humano?" abaixo
+    </header>
+
+    <section class="container">
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🧠 Introdução à IA</h3>
+                <p>
+                    Estudamos os conceitos fundamentais da Inteligência Artificial,
+                    compreendendo sua presença no cotidiano e seu impacto na sociedade.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>✍️ Engenharia de Prompt</h3>
+                <p>
+                    Aprendemos a criar instruções eficientes para ferramentas de IA,
+                    obtendo respostas mais precisas e úteis.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🎨 Criação de Imagens com IA</h3>
+                <p>
+                    Exploramos ferramentas capazes de gerar imagens por meio de
+                    descrições textuais, estimulando a criatividade.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Projeto: IA ou Humano?</h3>
+                <p>
+                    Os estudantes utilizaram tentam reconhecer frases de
+                    produção humana e de IA, muito comum em redes sociais
+                </p>
+            </div>
+
+            <div class="card game-card">
+
+                <h3>🎮 Jogo IA ou Humano?</h3>
+
+                <p>
+                    Você consegue descobrir se um texto foi escrito por uma
+                    pessoa ou gerado por Inteligência Artificial?
+                </p>
+
+                <ul class="game-features">
+                    <li>🧠 Analise textos</li>
+                    <li>⚡ Feedback imediato</li>
+                    <li>🏆 Ganhe pontos</li>
+                    <li>📚 Aprenda sobre IA</li>
+                </ul>
+
+                <a href="#quiz-ia" class="btn-game">
+                    Jogar Agora
+                </a>
+
+            </div>
+
+            <div class="card">
+                <h3>📸 Registros das Atividades</h3>
+                <p>
+                    Utilizamos diversas ferramentas digitais durante a eletiva,
+                    incluindo o Google Teachable Machine, plataformas de IA
+                    generativa e recursos digitais para aprendizagem.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+       
+    <section class="puzzle-section">
+
+    <h2>🧩 Monte o Fluxo da Inteligência Artificial</h2>
+
+    <p>
+        Clique nas etapas na ordem correta para descobrir como
+        um sistema de Inteligência Artificial aprende.
+    </p>
+    <section class="como-funciona">
+
+    <h2>🤖 Como uma Inteligência Artificial Aprende?</h2>
+
+    <p>
+        Antes de montar o fluxo, observe como sistemas inteligentes são
+        utilizados no dia a dia.
+    </p>
+
+    <div class="fluxo-cards">
+
+        <div class="fluxo-card">
+
+            <span>📱</span>
+
+            <h3>Primeiro...</h3>
+
+            <p>
+                São observadas informações como curtidas,
+                pesquisas, tempo de visualização, interesses,
+                compras e interações realizadas pelos usuários.
+            </p>
+
+        </div>
+
+        <div class="fluxo-card">
+
+            <span>🔎</span>
+
+            <h3>Depois...</h3>
+
+            <p>
+                O sistema procura semelhanças entre os dados
+                recebidos para descobrir comportamentos e
+                características que se repetem.
+            </p>
+
+        </div>
+
+        <div class="fluxo-card">
+
+            <span>⚙️</span>
+
+            <h3>Em seguida...</h3>
+
+            <p>
+                O computador utiliza milhares de exemplos
+                para aprender sozinho e melhorar suas decisões.
+            </p>
+
+        </div>
+
+        <div class="fluxo-card">
+
+            <span>✅</span>
+
+            <h3>Então...</h3>
+
+            <p>
+                Novas informações são analisadas e comparadas
+                com aquilo que foi aprendido anteriormente.
+            </p>
+
+        </div>
+
+        <div class="fluxo-card">
+
+            <span>💡</span>
+
+            <h3>Por fim...</h3>
+
+            <p>
+                O sistema sugere conteúdos, músicas, vídeos,
+                produtos ou outras informações que considera
+                mais relevantes para cada pessoa.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <div class="puzzle-pieces">
+
+        <button onclick="selecionarEtapa('classificacao')">
+            🎯 Classificação
+        </button>
+
+        <button onclick="selecionarEtapa('dados')">
+            📊 Coleta de Dados
+        </button>
+
+        <button onclick="selecionarEtapa('treinamento')">
+            🧠 Treinamento
+        </button>
+
+        <button onclick="selecionarEtapa('padroes')">
+            🔍 Identificação de Padrões
+        </button>
+
+        <button onclick="selecionarEtapa('previsao')">
+            💡 Sugestão ou Previsão
+        </button>
+
+    </div>
+
+    <div id="fluxoMontado"></div>
+
+    <div id="resultadoPuzzle"></div>
+        <button
+    id="reiniciarPuzzle"
+    class="btn-reiniciar"
+    onclick="reiniciarPuzzle()">
+
+    🔄 Reiniciar Desafio
+
+</button>
+
+</section>
+
+
+    <section class="projeto-destaque">
+
+        <h2>🔎 Projeto Desenvolvido</h2>
+
+        <p>
+Durante a eletiva, os estudantes utilizaram o Google
+Teachable Machine para criar um modelo de Inteligência Artificial.
+A ferramenta permite treinar computadores por meio de exemplos,
+ensinando-os a reconhecer padrões em dados.
+
+Neste projeto, foram utilizados exemplos de conteúdos produzidos
+por pessoas e conteúdos gerados por Inteligência Artificial.
+Após o treinamento, o modelo passou a identificar características
+presentes em cada tipo de conteúdo, demonstrando na prática como
+funciona o aprendizado de máquina.
+</p>
+
+        <a
+            class="botao-modelo"
+            href="https://teachablemachine.withgoogle.com/models/hUHR48XkY/"
+            target="_blank">
+
+            Testar Modelo Original
+</div>
+
+        </a>
+
+    </section>
+
+    <section id="quiz-ia" class="quiz-section">
+
+        <h2>🎮 Desafio IA ou Humano?</h2>
+
+        <div class="quiz-card">
+
+            <p id="textoQuiz">
+                Carregando pergunta...
+            </p>
+
+            <div class="quiz-buttons">
+
+                <button onclick="responder('ia')">
+                    🤖 IA
+                </button>
+
+                <button onclick="responder('humano')">
+                    👨 Humano
+                </button>
+
+            </div>
+
+            <div id="resultado"></div>
+
+        </div>
+
+    </section>
+
+    <section class="competencias">
+
+        <h2>🌟 Competências Desenvolvidas</h2>
+
+        <div class="badges">
+
+            <span>✅ Pensamento Crítico</span>
+            <span>✅ Cultura Digital</span>
+            <span>✅ Criatividade</span>
+            <span>✅ Trabalho em Equipe</span>
+            <span>✅ Comunicação</span>
+            <span>✅ Resolução de Problemas</span>
+
+        </div>
+
+    </section>
+
+    
+
+    <footer>
+
+        <p>
+            Programa Ensino Integral • IA na Prática • 2026
+        </p>
+
+        <p>
+            Culminância da Eletiva de Inteligência Artificial
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
